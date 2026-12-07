@@ -1,0 +1,5 @@
+docker compose up -d
+docker exec -it clausewise-ollama ollama pull llama3.2:3b
+docker exec -it clausewise-ollama ollama pull nomic-embed-text
+pip install -r requirements.txt
+streamlit run main.py
